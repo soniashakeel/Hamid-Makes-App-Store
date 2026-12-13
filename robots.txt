@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://soniashakeel.github.io/Hamid-Makes-App-Store/sitemap.xml
